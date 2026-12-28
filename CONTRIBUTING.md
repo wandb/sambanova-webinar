@@ -30,6 +30,8 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 
 ### Development Process
 
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/sambanova-webinar/issues).
+
 1. Fork the repo and create your branch from `main`
 2. If you've added code that should be tested, add tests
 3. If you've changed APIs, update the documentation
@@ -148,6 +150,8 @@ describe('YourComponent', () => {
 
 ### Git Workflow
 
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/sambanova-webinar/issues).
+
 1. Create a new branch for your feature:
 ```bash
 git checkout -b feature/your-feature-name
@@ -162,6 +166,8 @@ git commit -m "fix: resolve bug in existing feature"
 3. Push to your fork and submit a pull request
 
 ### Pull Request Process
+
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/sambanova-webinar/issues).
 
 1. Update the README.md with details of changes if applicable
 2. Update the documentation if you're changing functionality
